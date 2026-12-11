@@ -1,8 +1,8 @@
 import Skill from "./Skill";
 
-const arrLanguages = ["HTML", "CSS", "JavaScript"];
+const arrLanguages = ["HTML", "CSS", "JavaScript", "TypeScript"];
 
-const arrFrameworkLibraries = ["React JS", "Tailwind CSS"];
+const arrFrameworkLibraries = ["Next JS", "Tailwind CSS", "PostgreSQL"];
 
 const arrOtherSkills = ["Claude Code", "Git and GitHub", "Vercel"];
 
