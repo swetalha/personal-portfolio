@@ -6,12 +6,12 @@ export default function Resume({ currentScreen }) {
     >
       <h1>My Resume</h1>
       <img
-        src="/Resume Image.png"
+        src="/Official Resume Image.png"
         alt="img-resume"
         className="w-[350px] rounded-xl"
       />
       <a
-        href="/Talha's Resume.pdf"
+        href="/Official Resume.pdf"
         download="Talha's Resume.pdf"
         className="active-link font-[500]"
       >
