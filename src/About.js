@@ -8,7 +8,7 @@ export default function About({ currentScreen }) {
         <h1 className="animate-float">
           Hey! I'm Talha, and
           <br />
-          I'm a Full Stack Developer.
+          I'm a Full Stack Engineer.
         </h1>
         <p className="text-[18px] mt-6">
           I'm an enthusiastic, self-taught developer who loves building
